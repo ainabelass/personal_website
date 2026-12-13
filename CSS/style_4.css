@@ -1,0 +1,59 @@
+body
+{
+	background-color: floralwhite;
+	text-align: center;
+	font-family: Georgia;
+}
+.navigation 
+{
+	text-align: right;
+	font-style: italic;
+    font-family: Georgia;
+}
+a:link, a:visited
+{
+	color: white;
+	background-color: palevioletred;
+	text-decoration: none;
+	padding: 12px;
+	display: inline-block;
+	border-radius: 10px;
+}
+a:hover 
+{
+	color: maroon;
+	background-color: lightpink;
+}
+h1
+{
+	background-color: transparent;
+    border: none;
+    color: saddlebrown;
+    font-size: 38px;
+}
+h2
+{
+	color: palevioletred;
+
+}
+h3
+{
+	color: rosybrown;
+}
+p 
+{
+	color: saddlebrown;
+	margin: 20px 100px;
+}
+table
+{
+	width: 50%;
+	border: 15px;
+	text-align: center;
+}
+td 
+{
+	border: 3px solid pink;
+    border-radius: 15px;
+    padding: 20px;
+}

@@ -1,0 +1,64 @@
+body 
+{
+    background-color: lavenderblush;
+    text-align: center;
+}
+.navigation
+{
+    text-align: right;
+    font-style: italic;
+    font-family: Georgia;
+}
+h1
+{
+    color: darkred;
+    text-align: center;
+}
+img 
+{
+    width: 400px;
+    border-radius: 20px;
+    border: 8px solid white;
+}
+h2
+{
+    color: rosybrown;
+}
+h3 
+{
+    color: maroon;
+    background-color: pink;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+ul, ol 
+{
+    display: inline-block;
+    text-align: left;
+    color: saddlebrown;
+    font-size: 17px;
+    line-height: 2;
+    background-color: white;
+    padding: 20px 40px;
+    border-radius: 15px;
+}
+a:link, a:visited
+{
+    color: white;
+    background-color: palevioletred;
+    text-decoration: none;
+    padding: 12px;
+    display: inline-block;
+    border-radius: 10px;
+    text-align: center;
+}
+a:hover 
+{
+    color: maroon;
+    background-color: lightpink;
+}
+table 
+{
+    border-spacing: 12px;
+}
